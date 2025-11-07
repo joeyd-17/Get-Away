@@ -1,0 +1,9 @@
+Car Frankly Frankly 0 10 3 3 4 4 0 6000 0 4 
+Car Franklyn Franklyn 0 10 3 3 10 8 0 6000 0 6 4 4 0 6000 0 4 
+Car Horton Horton 0 89 43 9 10 6 0 6500 1 8 
+Car Jonathan Jonathan 1 12 12 12 6 6 1 6000 0 5 
+Car Open Open 3 50 4 -1 11 6 0 6200 1 8 
+Car Car! Car! 2 44 -3 2 11 6 0 6200 1 8 
+Car Car Car 0 45 34 5 9 7 1 6000 0 5 
+Car Brad Brad 1 45 54 5 11 6 0 6200 1 8 
+Car Frank Frank 2 335 4 43 0 0 0 0 0 0 
